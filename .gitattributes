@@ -1,4 +1,2 @@
 *.cmd -text
 *.command -text
-*.ps1 -text
-*.pl -text
